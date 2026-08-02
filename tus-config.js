@@ -5,7 +5,7 @@
  * Numarayı buraya yazman yeterli.
  */
 window.TUS_CONFIG = {
-  whatsapp: "905000000000", // ← gerçek Business numarasını buraya koy
+  whatsapp: "905073066666",
   instagram: "https://www.instagram.com/tus.experience/",
 };
 

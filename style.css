@@ -137,23 +137,14 @@ body:not(:has(.tus-hero)) {
 .tus-hero__media img.is-active {
 	opacity: 1;
 }
-/* Keep bottles / cups in frame on wide screens */
-.tus-hero__media img[data-focus="lineup"] { object-position: center 42%; }
-.tus-hero__media img[data-focus="cheers"] { object-position: center 45%; }
-.tus-hero__media img[data-focus="party"] { object-position: center 55%; }
-.tus-hero__media img[data-focus="pool"] { object-position: center 58%; }
-.tus-hero__media img[data-focus="boat"] { object-position: center 72%; }
+.tus-hero__media img[data-focus="lineup"] { object-position: center 40%; }
 @media (max-width: 700px) {
-	.tus-hero__media img[data-focus="lineup"] { object-position: center 38%; }
-	.tus-hero__media img[data-focus="cheers"] { object-position: center 40%; }
-	.tus-hero__media img[data-focus="party"] { object-position: center 48%; }
-	.tus-hero__media img[data-focus="pool"] { object-position: center 52%; }
-	.tus-hero__media img[data-focus="boat"] { object-position: center 68%; }
+	.tus-hero__media img[data-focus="lineup"] { object-position: center 36%; }
 }
 .tus-hero__shade {
 	position: absolute;
 	inset: 0;
-	background: linear-gradient(180deg, rgba(0,0,0,.2) 0%, rgba(0,0,0,.45) 40%, rgba(0,0,0,.82) 72%, #000 100%);
+	background: linear-gradient(180deg, rgba(0,0,0,.12) 0%, rgba(0,0,0,.35) 38%, rgba(0,0,0,.78) 70%, #000 100%);
 	z-index: 1;
 	pointer-events: none;
 }

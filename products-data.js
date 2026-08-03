@@ -11,7 +11,7 @@ window.TUS_PRODUCTS = [
     description:
       "Doğanın en taze ve otsu dokunuşunu bardağımıza taşıyan Tús Kuzu, kuzu kulağının ekşimsi aroması ile yeşil elmanın ferahlatıcı çıtırlığını mükemmel bir dengede buluşturuyor. Evde hazırlayacağınız kokteyllere sıra dışı, canlı ve botanik bir karakter kazandırmak için ideal bir karışım.",
     image: "../images/product-kuzu.png",
-    gallery: ["../images/product-kuzu.png", "../images/product-kuzu-2.png"],
+    gallery: ["../images/product-kuzu.png", "../images/product-kuzu-2.png", "../images/product-kuzu-3.png"],
     prices: { "500": 450, "950": 750 },
   },
   {
@@ -35,7 +35,7 @@ window.TUS_PRODUCTS = [
     description:
       "Klasik barmenlik sanatının en temel yapı taşını narenciye kabuklarından elde edilen geleneksel oleo saccharum ile yeniden yorumlayan kusursuz bir denge. Portakal, limon ve greyfurt üçlüsünün zengin aromatik derinliği, tüm favori içkilerinizle kusursuz bir uyum yakalayarak her yudumda premium bir bar kalitesi sunuyor.",
     image: "../images/product-sweet-sour.png",
-    gallery: ["../images/product-sweet-sour.png", "../images/life-lineup.png", "../images/life-boat.png"],
+    gallery: ["../images/product-sweet-sour.png", "../images/product-sweet-sour-2.png"],
     prices: { "500": 450, "950": 750 },
   },
   {
@@ -71,7 +71,7 @@ window.TUS_PRODUCTS = [
     description:
       "Taze sıkılmış nar suyunun yoğun ve meyvemsi karakterini, egzotik hindistan cevizi şurubu ve kakao çekirdeğinin sofistike dokunuşuyla harmanlayan sıra dışı bir başyapıt. Meyvemsi tazelik ile bitter çikolatanın derin notaları arasında gidip gelen bu büyüleyici lezzet, kokteyl tutkunları için benzersiz bir keşif alanı yaratıyor.",
     image: "../images/product-pome.png",
-    gallery: ["../images/product-pome.png", "../images/life-pool.png", "../images/life-party.png"],
+    gallery: ["../images/product-pome.png", "../images/product-pome-2.png"],
     prices: { "500": 450, "950": 750 },
   },
   {

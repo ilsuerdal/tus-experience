@@ -4,6 +4,16 @@
 (function () {
   'use strict';
 
+  // Transparent header merges with hero at top; solid after scroll
+  var nav = document.querySelector('.tus-nav');
+  if (nav) {
+    var onScroll = function () {
+      nav.classList.toggle('is-scrolled', window.scrollY > 24);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
+
   // Hero background crossfade — ~2.5s per frame
   var slides = document.querySelectorAll('.tus-hero__media img');
   if (slides.length > 1) {

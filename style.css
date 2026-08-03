@@ -187,7 +187,7 @@ body:not(:has(.tus-hero)) {
 .tus-divider span {
 	font-size: 11px;
 	letter-spacing: 0.22em;
-	text-transform: uppercase;
+	text-transform: none;
 	font-weight: 600;
 	color: var(--tus-soft);
 }

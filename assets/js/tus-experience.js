@@ -14,19 +14,8 @@
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 
-  // Hero background crossfade — ~2.5s per frame
-  var slides = document.querySelectorAll('.tus-hero__media img');
-  if (slides.length > 1) {
-    var idx = 0;
-    slides[0].classList.add('is-active');
-    setInterval(function () {
-      slides[idx].classList.remove('is-active');
-      idx = (idx + 1) % slides.length;
-      slides[idx].classList.add('is-active');
-    }, 2500);
-  } else if (slides.length === 1) {
-    slides[0].classList.add('is-active');
-  }
+  var heroImg = document.querySelector('.tus-hero__media img');
+  if (heroImg) heroImg.classList.add('is-active');
 
   // Soft reveal for sections
   var nodes = document.querySelectorAll('.tus-section, .tus-story, .tus-cat, .tus-step');

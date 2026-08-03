@@ -23,7 +23,7 @@ window.TUS_PRODUCTS = [
     description:
       "Yaz mevsiminin en tatlı müjdecisi çileğin, taze fesleğen yapraklarının aromatik ferahlığı ve limonun canlı asiditesiyle harmanlandığı ikonik bir lezzet. Bahçeden bardağa taze bir nefes taşıyan bu eşsiz karışım, damakta bıraktığı tatlı ve otsu dengesiyle her yudumda yazın enerjisini hissettiriyor.",
     image: "../images/product-berry.png",
-    gallery: ["../images/product-berry.png", "../images/life-party.png", "../images/life-pool.png"],
+    gallery: ["../images/product-berry.png"],
     prices: { "500": 450, "950": 750 },
   },
   {
@@ -47,7 +47,7 @@ window.TUS_PRODUCTS = [
     description:
       "Tropikal çarkıfelek meyvesinin tatlı-ekşi egzotikliğini, arka planda hafifçe hissettiğiniz kuru arnavut biberinin sıcak ve heyecan verici acısıyla buluşturan cesur bir deneyim. Damakta bıraktığı tatlı dokunuşun ardından gelen o zarif baharatlı vuruş, kokteyl saatlerinizi unutulmaz kılacak.",
     image: "../images/product-chili-passion.png",
-    gallery: ["../images/product-chili-passion.png", "../images/life-lineup.png", "../images/life-party.png"],
+    gallery: ["../images/product-chili-passion.png"],
     prices: { "500": 600, "950": 900 },
   },
   {
@@ -59,7 +59,7 @@ window.TUS_PRODUCTS = [
     description:
       "Akdeniz'in güneş dolu bahçelerinden toplanan tatlı ve sulu satsuma mandarinlerinin, narin portakal çiçeği aromalı agave balı ile zarif buluşması. Damakta yumuşak, ipeksi ve ferah bir tat bırakan bu özel karışım, yudumladığınız anda sizi ferahlatıcı bir yaz akşamına ışınlayacak.",
     image: "../images/product-satsuma.png",
-    gallery: ["../images/product-satsuma.png", "../images/life-boat.png", "../images/life-pool.png"],
+    gallery: ["../images/product-satsuma.png"],
     prices: { "500": 650, "950": 950 },
   },
   {
@@ -83,7 +83,7 @@ window.TUS_PRODUCTS = [
     description:
       "Uzak Doğu'nun aromatik ve parfümsü yuzu narenciyesinin, taze frambuazın tatlı-ekşi canlılığı ve kiraz çiçeği notalarıyla zarif uyumu. Zarif, baştan çıkarıcı ve modern profiliyle kokteyllerine hem görsel hem de aromatik olarak sofistike bir imza atmak isteyenler için birebir.",
     image: "../images/product-raspberry-yuzu.png",
-    gallery: ["../images/product-raspberry-yuzu.png", "../images/life-lineup.png", "../images/life-cheers.png"],
+    gallery: ["../images/product-raspberry-yuzu.png"],
     prices: { "500": 650, "950": 950 },
   },
 ];

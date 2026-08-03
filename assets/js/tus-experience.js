@@ -18,7 +18,7 @@
   if (heroImg) heroImg.classList.add('is-active');
 
   // Soft reveal for sections
-  var nodes = document.querySelectorAll('.tus-section, .tus-story, .tus-cat, .tus-step');
+  var nodes = document.querySelectorAll('.tus-section, .tus-story, .tus-moments, .tus-cat, .tus-step');
   if (!('IntersectionObserver' in window) || !nodes.length) return;
 
   var io = new IntersectionObserver(function (entries) {
